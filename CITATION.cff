@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software when you use it to obtain published results or discuss its implementation. Include the version or Git commit you used where applicable."
+type: software
+title: "Modelling and Sizing of Community Battery Storage for Peer-to-Peer Energy Sharing: Simulation Software"
+authors:
+  - family-names: Schriefl
+    given-names: Andreas
+    affiliation: Alpen-Adria-Universität Klagenfurt
+repository-code: "https://github.com/smartgrids-aau/p2p-community-battery"
+url: "https://github.com/smartgrids-aau/p2p-community-battery"
